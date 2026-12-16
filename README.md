@@ -1,105 +1,116 @@
 <div align="center">
 
-# SHAJJAT HASSAN
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Shajjat%20Hassan&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CSE%20Student%20%C2%B7%20Cybersecurity%20Explorer&descAlignY=58&descSize=20" alt="Shajjat Hassan — CSE Student · Cybersecurity Explorer" width="100%">
 
-### CYBERSECURITY · SYSTEMS · CODE
+*Curious about what happens beneath the interface — how systems are built, how they fail, and how they can be made more secure.*
 
-*Curious about what happens beneath the interface —*  
-*how systems are built, how they fail, and how they can be made more secure.*
-
-`SECURITY` · `LINUX` · `NETWORKING` · `DEVELOPMENT`
+<img src="https://img.shields.io/github/followers/hassanshajjat?label=Followers&style=for-the-badge&color=8b5cf6&logo=github&logoColor=white" alt="GitHub followers">
+<img src="https://komarev.com/ghpvc/?username=hassanshajjat&label=Profile%20views&color=06b6d4&style=for-the-badge" alt="Profile views">
 
 </div>
 
 ---
 
-## 01 / PROFILE
+## 👋 About Me
 
-I'm a CSE student exploring the world of cybersecurity with a focus on understanding systems rather than simply using them.
+I'm a CSE student exploring cybersecurity with a focus on understanding systems rather than simply using them.
 
-My interests revolve around **security, networks, Linux, programming, and secure software development** — constantly learning, experimenting, and building along the way.
+- 🔐 Interested in **web security, network security, and vulnerability analysis**
+- 🐧 Exploring **Linux and systems** from the inside out
+- 🛠️ Learning to build **secure software**, not just software that works
+- 🌱 Currently on the path: **Learning → Experimenting → Building**
 
 > Break it. Understand it. Secure it.
 
+```javascript
+const shajjat = {
+  role: "CSE Student",
+  focus: ["Cybersecurity", "Networks", "Linux"],
+  exploring: ["Web Security", "Vulnerability Analysis", "Secure Development"],
+  motto: "Break it. Understand it. Secure it."
+};
+```
+
 ---
 
-## 02 / SECURITY FOCUS
+## 🧰 Tech Stack
 
-| AREA | EXPLORING |
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+
+</div>
+
+---
+
+## 🔐 Security Focus
+
+| Area | What I'm Exploring |
 |:---:|:---|
-| 🔐 | **Web Security** |
-| 🌐 | **Network Security** |
-| 🐧 | **Linux & Systems** |
-| 🧩 | **Vulnerability Analysis** |
-| 🛠️ | **Secure Development** |
-
-> *Learning security means understanding both how systems work — and where they can go wrong.*
+| 🌐 | **Web Security** — how web applications communicate and where they can go wrong |
+| 🛡️ | **Network Security** — protocols, traffic, and the systems behind them |
+| 🐧 | **Linux & Systems** — working closer to the operating system |
+| 🧩 | **Vulnerability Analysis** — finding weak configurations and hardening gaps |
+| 🛠️ | **Secure Development** — building software with security in mind from the start |
 
 ---
 
-## 03 / TECH STACK
+## ⭐ Featured Project
+
+### [Sentinel — Security Header Analyzer](https://github.com/hassanshajjat/sentinel-security-header-analyzer)
+
+A lightweight Python tool for analyzing HTTP security headers and identifying common web security hardening gaps.
+
+- 🔍 Detects missing or weak HTTP security headers
+- 📊 Calculates a weighted security score
+- 🔀 Redirect-aware analysis with configurable timeouts
+- 🎓 Built as a learning-focused security utility
 
 <div align="center">
 
-### LANGUAGES
-
-`C` · `C++` · `Python` · `Java` · `JavaScript`
-
-### WEB
-
-`HTML` · `CSS` · `JavaScript`
-
-### SYSTEMS & TOOLS
-
-`Linux` · `Git` · `GitHub` · `VS Code`
-
-### SECURITY
-
-`Networking` · `Web Security` · `Vulnerability Analysis`
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Web%20Security-8b5cf6?style=flat-square" alt="Web Security">
+<img src="https://img.shields.io/badge/HTTP-06b6d4?style=flat-square" alt="HTTP">
+<img src="https://img.shields.io/badge/CLI%20Tool-f97316?style=flat-square" alt="CLI Tool">
 
 </div>
 
 ---
 
+## 📊 GitHub Stats
+
 <div align="center">
 
-*Tools change. Curiosity doesn't.*
+<img src="https://github-readme-stats.vercel.app/api?username=hassanshajjat&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Shajjat Hassan's GitHub stats" height="165">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassanshajjat&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" height="165">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=hassanshajjat&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub contribution streak">
 
 </div>
 
 ---
 
-## 04 / SECURITY CONSOLE
-
-<div align="center">
-
-<img src="./assets/security-console.svg" alt="Security Console" width="100%">
-
-</div>
-
----
-
-## 05 / CURRENTLY EXPLORING
+## 🚀 Currently Exploring
 
 <div align="center">
 
 `CYBERSECURITY` · `LINUX` · `NETWORKING` · `WEB SECURITY`
 
-<br>
+**LEARN → RESEARCH → EXPERIMENT → IMPROVE**
 
-**Learning → Experimenting → Building**
+*Tools change. Curiosity doesn't.*
 
-<br>
-
-*Exploring how systems communicate, how vulnerabilities emerge,*  
-*and how secure software can be built.*
-
-</div>
-
----
-
-<div align="center">
-
-`LEARN` → `RESEARCH` → `EXPERIMENT` → `IMPROVE`
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="" width="100%">
 
 </div>
