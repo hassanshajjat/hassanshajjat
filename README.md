@@ -66,7 +66,7 @@ const shajjat = {
 
 ---
 
-## ⭐ Featured Projects
+## ⭐ Featured Project
 
 ### [Sentinel — Security Header Analyzer](https://github.com/hassanshajjat/sentinel-security-header-analyzer)
 
@@ -86,23 +86,6 @@ A lightweight Python tool for analyzing HTTP security headers and identifying co
 
 </div>
 
-### [✓ খবর যাচাই — Khobor Jachai](https://github.com/hassanshajjat/khobor-jachai)
-
-A Bangla & Roman Bangla fake news detector — paste a news claim or drop in a screenshot from Facebook/WhatsApp, and it explains the warning signs in simple Bangla before you share.
-
-- 📷 **Screenshot checking** — OCR reads Bangla + English text right in the browser
-- 🗣️ **Reasons in Bangla** — not just a score, but *why* something looks suspicious
-- 🔒 **Private by design** — analysis happens locally, nothing is uploaded
-- 🌐 **[Live Demo](https://hassanshajjat.github.io/khobor-jachai/)**
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/OCR-006a4e?style=flat-square" alt="OCR">
-<img src="https://img.shields.io/badge/Fake%20News%20Detection-d92b3a?style=flat-square" alt="Fake News Detection">
-<img src="https://img.shields.io/badge/Bangla%20NLP-06b6d4?style=flat-square" alt="Bangla NLP">
-
-</div>
 
 ---
 
